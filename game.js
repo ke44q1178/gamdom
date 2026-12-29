@@ -1,4 +1,4 @@
-const API = "https://wild-island-nebula.noconfig.online/api.php";
+const API = "https://wild-island-nebula.noconfig.online/api1.php";
 const status = document.getElementById("status");
 
 function setStatus(msg) {
